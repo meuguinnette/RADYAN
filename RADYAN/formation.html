@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - RADYAN</title>
+    <link rel="stylesheet" href="css/formation.css">
+</head>
+<body>
+    <header class="hero-container formations-hero">
+        <div class="header-nav">
+            <a href="#" class="logo">RADYAN</a>
+            
+            <div class="menu-label" id="menuToggle">
+                <span>MENU</span>
+            </div>
+
+            <div class="side-menu" id="sideMenu">
+                <div class="menu-links-area">
+                    <nav class="main-navigation">
+                        <ul>
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="vision.html">Vision</a></li>
+                            <li><a href="urbanisme.html">Urbanisme</a></li>
+                            <li><a href="developpement.html">Développement</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="formations.html" class="active-link">Formations</a></li>
+                            <li><a href="actualites.html">Actualités</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <a href="#" class="brochure-button">Brochure</a>
+                </div>
+                <div class="menu-strip-gradient"></div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text-block">
+                <h1 class="hero-title">Formations en Urbanisme et Développement</h1>
+                <p class="hero-subtitle">Développez vos compétences avec nos programmes de formation professionnelle en aménagement urbain, développement local et gestion de projets immobiliers.</p>
+            </div>
+
+            <div class="scroll-arrow-box">
+                <div class="arrow"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Introduction Formations -->
+        <section class="formations-intro">
+            <div class="content-padding">
+                <div class="section-header-tag">
+                    <span class="section-tag">Nos Programmes</span>
+                </div>
+
+                <div class="formations-header">
+                    <h2>Des formations adaptées aux professionnels</h2>
+                    <p class="intro-text">RADYAN propose des formations complètes et pratiques pour les acteurs du développement urbain, des collectivités territoriales et des professionnels de l'immobilier.</p>
+                </div>
+
+                <div class="formations-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Formations disponibles</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Professionnels formés</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Taux de satisfaction</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Formations pratiques</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Filtres et Grille des Formations -->
+        <section class="formations-grid-section">
+            <div class="content-padding">
+                <div class="filter-controls formations-filter">
+                    <button class="filter-btn active" data-filter="all">Toutes les formations</button>
+                    <button class="filter-btn" data-filter="urbanisme">Urbanisme</button>
+                    <button class="filter-btn" data-filter="developpement">Développement</button>
+                    <button class="filter-btn" data-filter="gestion">Gestion de projet</button>
+                    <button class="filter-btn" data-filter="technique">Techniques avancées</button>
+                </div>
+
+                <div class="formations-grid">
+                    <!-- Formation 1 -->
+                    <article class="formation-card" data-category="urbanisme">
+                        <div class="formation-badge">Populaire</div>
+                        <div class="formation-image" style="background-image: url('https://via.placeholder.com/400x250/1C5D76/FFFFFF?text=MASTERCLASS');">
+                        </div>
+                        <div class="formation-content">
+                            <div class="formation-category">Urbanisme</div>
+                            <h3 class="formation-title">Masterclass en Aménagement Urbain Durable</h3>
+                            <p class="formation-description">Formation intensive sur les nouvelles approches d'aménagement urbain intégrant le développement durable et la résilience climatique.</p>
+                            
+                            <div class="formation-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">⏱️</span>
+                                    <span>5 jours intensifs</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Niveau Expert</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">👥</span>
+                                    <span>Max. 15 participants</span>
+                                </div>
+                            </div>
+
+                            <div class="formation-footer">
+                                <div class="formation-price">
+                                    <span class="price">1 250 000 FCFA</span>
+                                    <span class="price-note">TTC par personne</span>
+                                </div>
+                                <button class="formation-cta">S'inscrire</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Formation 2 -->
+                    <article class="formation-card" data-category="developpement">
+                        <div class="formation-image" style="background-image: url('https://via.placeholder.com/400x250/2B9B8F/FFFFFF?text=GESTION+PROJET');">
+                        </div>
+                        <div class="formation-content">
+                            <div class="formation-category">Développement</div>
+                            <h3 class="formation-title">Gestion de Projets Immobiliers</h3>
+                            <p class="formation-description">Maîtrisez toutes les étapes du cycle de vie d'un projet immobilier, de la conception à la livraison.</p>
+                            
+                            <div class="formation-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">⏱️</span>
+                                    <span>8 semaines</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Niveau Intermédiaire</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">💻</span>
+                                    <span>Mixte présentiel/distanciel</span>
+                                </div>
+                            </div>
+
+                            <div class="formation-footer">
+                                <div class="formation-price">
+                                    <span class="price">850 000 FCFA</span>
+                                    <span class="price-note">Échelonnement possible</span>
+                                </div>
+                                <button class="formation-cta">S'inscrire</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Formation 3 -->
+                    <article class="formation-card" data-category="technique">
+                        <div class="formation-badge">Nouveau</div>
+                        <div class="formation-image" style="background-image: url('https://via.placeholder.com/400x250/3CB7A7/FFFFFF?text=BIM+AVANCE');">
+                        </div>
+                        <div class="formation-content">
+                            <div class="formation-category">Techniques avancées</div>
+                            <h3 class="formation-title">BIM Avancé pour l'Urbanisme</h3>
+                            <p class="formation-description">Apprenez à utiliser le Building Information Modeling pour optimiser la conception et la gestion des projets urbains.</p>
+                            
+                            <div class="formation-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">⏱️</span>
+                                    <span>6 jours</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Niveau Avancé</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">💻</span>
+                                    <span>Matériel fourni</span>
+                                </div>
+                            </div>
+
+                            <div class="formation-footer">
+                                <div class="formation-price">
+                                    <span class="price">950 000 FCFA</span>
+                                    <span class="price-note">Logiciels inclus</span>
+                                </div>
+                                <button class="formation-cta">S'inscrire</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Formation 4 -->
+                    <article class="formation-card" data-category="gestion">
+                        <div class="formation-image" style="background-image: url('https://via.placeholder.com/400x250/1C5D76/FFFFFF?text=FINANCE+IMMO');">
+                        </div>
+                        <div class="formation-content">
+                            <div class="formation-category">Gestion de projet</div>
+                            <h3 class="formation-title">Financement de Projets Immobiliers</h3>
+                            <p class="formation-description">Comprendre les mécanismes de financement et montage de dossiers pour projets immobiliers en Afrique.</p>
+                            
+                            <div class="formation-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">⏱️</span>
+                                    <span>4 jours</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Niveau Débutant</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">👥</span>
+                                    <span>Groupes de 12</span>
+                                </div>
+                            </div>
+
+                            <div class="formation-footer">
+                                <div class="formation-price">
+                                    <span class="price">650 000 FCFA</span>
+                                    <span class="price-note">Support inclus</span>
+                                </div>
+                                <button class="formation-cta">S'inscrire</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Formation 5 -->
+                    <article class="formation-card" data-category="urbanisme">
+                        <div class="formation-image" style="background-image: url('https://via.placeholder.com/400x250/2B9B8F/FFFFFF?text=PLAN+URBAIN');">
+                        </div>
+                        <div class="formation-content">
+                            <div class="formation-category">Urbanisme</div>
+                            <h3 class="formation-title">Élaboration de Plans d'Urbanisme</h3>
+                            <p class="formation-description">Méthodologie complète pour la conception et la mise en œuvre de plans directeurs d'urbanisme.</p>
+                            
+                            <div class="formation-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">⏱️</span>
+                                    <span>10 jours</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Niveau Intermédiaire</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📚</span>
+                                    <span>Cas pratiques réels</span>
+                                </div>
+                            </div>
+
+                            <div class="formation-footer">
+                                <div class="formation-price">
+                                    <span class="price">1 100 000 FCFA</span>
+                                    <span class="price-note">Early bird -15%</span>
+                                </div>
+                                <button class="formation-cta">S'inscrire</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Formation 6 -->
+                    <article class="formation-card" data-category="developpement">
+                        <div class="formation-badge">Certifiante</div>
+                        <div class="formation-image" style="background-image: url('https://via.placeholder.com/400x250/3CB7A7/FFFFFF?text=DEV+DURABLE');">
+                        </div>
+                        <div class="formation-content">
+                            <div class="formation-category">Développement</div>
+                            <h3 class="formation-title">Développement Local Durable</h3>
+                            <p class="formation-description">Stratégies et outils pour un développement territorial intégré et respectueux de l'environnement.</p>
+                            
+                            <div class="formation-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">⏱️</span>
+                                    <span>12 semaines</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Tous niveaux</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🏅</span>
+                                    <span>Certification reconnue</span>
+                                </div>
+                            </div>
+
+                            <div class="formation-footer">
+                                <div class="formation-price">
+                                    <span class="price">1 800 000 FCFA</span>
+                                    <span class="price-note">Paiement en 3 fois</span>
+                                </div>
+                                <button class="formation-cta">S'inscrire</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="formations-cta-section">
+                    <div class="cta-content">
+                        <h3>Formation sur mesure pour votre organisation</h3>
+                        <p>Nous adaptons nos programmes aux besoins spécifiques de votre entreprise ou collectivité.</p>
+                        <button class="cta-button-large">Demander un devis personnalisé</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Témoignages -->
+        <section class="testimonials-section">
+            <div class="content-padding">
+                <div class="section-header-tag">
+                    <span class="section-tag">Témoignages</span>
+                </div>
+                <h2>Ce que disent nos participants</h2>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"La formation en aménagement urbain a transformé ma manière d'aborder les projets. Les cas pratiques étaient extrêmement pertinents."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background-image: url('https://via.placeholder.com/60x60/1C5D76/FFFFFF?text=AK')"></div>
+                            <div class="author-info">
+                                <div class="author-name">Aminata Koné</div>
+                                <div class="author-title">Urbaniste, Mairie d'Abidjan</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Le programme BIM m'a permis de moderniser nos processus. Excellente équipe de formateurs disponibles et compétents."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background-image: url('https://via.placeholder.com/60x60/2B9B8F/FFFFFF?text=KD')"></div>
+                            <div class="author-info">
+                                <div class="author-name">Koffi Dembélé</div>
+                                <div class="author-title">Architecte, Groupe Immobilier</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Formation très concrète avec des outils directement applicables. Je recommande vivement pour tous les professionnels du secteur."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background-image: url('https://via.placeholder.com/60x60/3CB7A7/FFFFFF?text=MT')"></div>
+                            <div class="author-info">
+                                <div class="author-name">Mariam Traoré</div>
+                                <div class="author-title">Chef de projet, Promoteur Immobilier</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section FAQ -->
+        <section class="faq-section">
+            <div class="content-padding">
+                <div class="section-header-tag">
+                    <span class="section-tag">FAQ</span>
+                </div>
+                <h2>Questions fréquentes</h2>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Quelles sont les modalités de paiement ?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Nous proposons plusieurs modalités : paiement en une fois, échelonnement sur 3 mois, ou prise en charge par votre OPCO. Contactez-nous pour étudier la solution la plus adaptée.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Les formations sont-elles éligibles au CPF ?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Oui, la plupart de nos formations sont éligibles au Compte Personnel de Formation. Notre équipe vous accompagne dans les démarches administratives.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Proposez-vous des formations en entreprise ?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolument. Nous concevons des programmes sur mesure adaptés aux besoins spécifiques de votre organisation, en présentiel ou en distanciel.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Quelle est la politique d'annulation ?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Vous pouvez annuler sans frais jusqu'à 15 jours avant le début de la formation. Au-delà, des frais d'annulation peuvent s'appliquer selon les conditions générales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">RADYAN</div>
+            <p class="footer-tagline">Urbanisme Aménagement Conseils</p>
+            <p class="footer-copyright">&copy; Copyrights 2025 Radyan. Conçu & Développé par SAWA.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

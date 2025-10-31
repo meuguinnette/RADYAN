@@ -1,0 +1,712 @@
+/* ===== VARIABLES CSS ===== */
+:root {
+    --primary-color: #1C5D76;
+    --primary-dark: #14455a;
+    --primary-light: #2a7a9a;
+    --secondary-color: #2B9B8F;
+    --secondary-dark: #1f7a70;
+    --secondary-light: #3cb7a7;
+    --accent-color: #3CB7A7;
+    --accent-dark: #2a9b8c;
+    --accent-light: #4fd4c2;
+    --text-color: #333333;
+    --text-light: #666666;
+    --text-lighter: #888888;
+    --light-bg: #F8FAFC;
+    --light-border: #E2E8F0;
+    --white: #FFFFFF;
+    --dark-bg: #1a1a1a;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --border-radius: 12px;
+    --border-radius-lg: 16px;
+}
+
+/* ===== RESET ET BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    line-height: 1.7;
+    color: var(--text-color);
+    background-color: var(--white);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* ===== LAYOUT GÉNÉRAL ===== */
+.content-padding {
+    padding: 0 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ===== HEADER ET NAVIGATION ===== */
+.hero-container {
+    position: relative;
+    height: 100%;
+}
+
+.contact-hero {
+    height: 70vh;
+    min-height: 600px;
+    background: 
+        linear-gradient(rgba(28, 93, 118, 0.8), rgba(43, 155, 143, 0.8)),
+        url('https://via.placeholder.com/1920x1080/1C5D76/FFFFFF?text=Urbanisme') center/cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-nav {
+    position: relative;
+    z-index: 100;
+    padding: 2rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--white);
+    text-decoration: none;
+    position: relative;
+    z-index: 101;
+}
+
+.menu-label {
+    color: var(--white);
+    cursor: pointer;
+    z-index: 101;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border: 2px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.menu-label:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.4);
+}
+
+/* ===== MENU LATÉRAL ===== */
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 400px;
+    height: 100vh;
+    background: var(--white);
+    z-index: 1000;
+    transition: var(--transition);
+    box-shadow: -5px 0 25px rgba(0,0,0,0.1);
+}
+
+.side-menu.active {
+    right: 0;
+}
+
+.menu-links-area {
+    padding: 6rem 2rem 2rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-links-area nav ul {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.menu-links-area nav li {
+    margin-bottom: 1rem;
+}
+
+.menu-links-area nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    transition: var(--transition);
+    display: block;
+    padding: 0.5rem 0;
+}
+
+.menu-links-area nav a:hover,
+.menu-links-area nav a.active-link {
+    color: var(--accent-color);
+    transform: translateX(10px);
+}
+
+.brochure-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: var(--accent-color);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: auto;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.brochure-button:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.menu-strip-gradient {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+}
+
+/* ===== HERO CONTENT ===== */
+.hero-content {
+    position: relative;
+    height: calc(100% - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.hero-citation-block {
+    max-width: 800px;
+    text-align: center;
+    padding: 0 2rem;
+    color: var(--white);
+}
+
+.citation-text {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.citation-author {
+    font-size: 1.1rem;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+/* ===== SECTION FORMULAIRE DE CONTACT ===== */
+.contact-form-section {
+    padding: 6rem 0;
+    background: var(--light-bg);
+}
+
+.section-header-tag {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.section-tag {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white);
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ===== BLOC INFORMATIONS ===== */
+.contact-info-block h2 {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.contact-intro {
+    color: var(--text-light);
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.info-items {
+    margin-bottom: 3rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.info-item:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.info-icon {
+    font-size: 1.5rem;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.info-content {
+    flex: 1;
+}
+
+.info-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+}
+
+.info-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.3rem;
+}
+
+.info-city,
+.info-note {
+    font-size: 0.9rem;
+    color: var(--text-lighter);
+}
+
+.social-media {
+    border-top: 2px solid var(--light-border);
+    padding-top: 2rem;
+}
+
+.social-title {
+    font-weight: 600;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-color);
+    color: var(--white);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.social-icon:hover {
+    background: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+/* ===== FORMULAIRE ===== */
+.contact-form {
+    background: var(--white);
+    padding: 3rem;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.contact-form h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 2rem;
+}
+
+.form-group.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.input-group {
+    position: relative;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid var(--light-border);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: var(--white);
+    transition: var(--transition);
+}
+
+.input-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.input-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%231C5D76'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1rem;
+}
+
+.input-group label {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    color: var(--text-lighter);
+    font-size: 1rem;
+    pointer-events: none;
+    transition: var(--transition);
+    background: var(--white);
+    padding: 0 0.5rem;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+.input-group input:focus + label,
+.input-group select:focus + label,
+.input-group textarea:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group select:not(:placeholder-shown) + label,
+.input-group textarea:not(:placeholder-shown) + label {
+    top: -0.5rem;
+    left: 0.8rem;
+    font-size: 0.8rem;
+    color: var(--accent-color);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-top: 0.3rem;
+}
+
+.checkbox-group label {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    line-height: 1.4;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 1.2rem 2rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.submit-button:active {
+    transform: translateY(0);
+}
+
+.button-loading {
+    display: none;
+}
+
+.submit-button.loading .button-text {
+    display: none;
+}
+
+.submit-button.loading .button-loading {
+    display: inline;
+}
+
+/* ===== SECTION CARTE ===== */
+.map-section {
+    padding: 0 0 6rem;
+}
+
+.map-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.map-description {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+.map-container-full-width {
+    width: 100%;
+}
+
+.map-area {
+    height: 500px;
+    background: 
+        linear-gradient(rgba(28, 93, 118, 0.1), rgba(43, 155, 143, 0.1)),
+        url('https://via.placeholder.com/1920x500/1C5D76/FFFFFF?text=Carte+de+la+Côte+d\'Ivoire') center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map-overlay {
+    text-align: center;
+    color: var(--white);
+    background: rgba(28, 93, 118, 0.9);
+    padding: 3rem;
+    border-radius: var(--border-radius);
+}
+
+.map-overlay-text {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.map-overlay p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===== SECTION RÉFÉRENCES ===== */
+.nos-references-section {
+    padding: 6rem 0;
+    background: var(--light-bg);
+}
+
+.references-logos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.reference-logo {
+    text-align: center;
+    padding: 2rem;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.reference-logo:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.reference-logo img {
+    max-width: 100%;
+    height: auto;
+    filter: grayscale(100%);
+    transition: var(--transition);
+}
+
+.reference-logo:hover img {
+    filter: grayscale(0%);
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+    background: var(--dark-bg);
+    color: var(--white);
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.footer-logo {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.footer-tagline {
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+.footer-copyright {
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    
+    .contact-info-block {
+        order: 2;
+    }
+    
+    .contact-form {
+        order: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-nav {
+        padding: 1.5rem 1rem;
+    }
+
+    .menu-label {
+        right: 1rem;
+    }
+
+    .hero-citation-block {
+        padding: 0 1rem;
+    }
+
+    .contact-form-section {
+        padding: 4rem 0;
+    }
+
+    .form-group.two-columns {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .contact-form {
+        padding: 2rem;
+    }
+
+    .info-item {
+        padding: 1rem;
+    }
+
+    .map-area {
+        height: 400px;
+    }
+
+    .map-overlay {
+        padding: 2rem;
+    }
+
+    .map-overlay-text {
+        font-size: 1.5rem;
+    }
+
+    .references-logos-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 2rem;
+    }
+
+    .side-menu {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-hero {
+        height: 60vh;
+        min-height: 500px;
+    }
+
+    .citation-text {
+        font-size: 1.1rem;
+    }
+
+    .contact-form {
+        padding: 1.5rem;
+    }
+
+    .info-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .map-area {
+        height: 300px;
+    }
+
+    .map-overlay {
+        padding: 1.5rem;
+    }
+
+    .map-overlay-text {
+        font-size: 1.2rem;
+    }
+}
